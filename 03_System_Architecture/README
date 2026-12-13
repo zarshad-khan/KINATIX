@@ -1,0 +1,35 @@
+# KINATIX — System Architecture Documentation
+
+This folder contains the architecture documents for the KINATIX Construction Management System semester project.
+
+## Project basis
+The submitted proposal describes a menu-driven construction management system with:
+- Project, worker, task, and material-request management
+- Recent-operation history and undo for selected actions
+- A project hierarchy of phases and subtasks
+- Task dependencies represented as a graph
+- Five required data structures: linked list, queue, stack, tree, and graph
+
+The proposal specifies **C++ with a text-based console interface**. The Python/Tkinter approach discussed during planning is a proposed implementation change and must be approved by the instructor before development proceeds.
+
+## Documents in this folder
+
+| File | What it explains |
+|---|---|
+| `01_System_Architecture.md` | Overall layers and how data moves through the application |
+| `02_Class_Diagram.md` | The seven proposal classes and their responsibilities |
+| `03_Linked_List_Architecture.md` | How project records are stored and managed |
+| `04_Queue_Architecture.md` | How material requests are processed FIFO |
+| `05_Stack_Architecture.md` | How recent operations and selected undo actions are handled |
+| `06_Tree_Architecture.md` | How projects, phases, and subtasks form a hierarchy |
+| `07_Graph_Architecture.md` | How task dependencies are represented and traversed using BFS/DFS |
+| `08_System_Workflow.md` | Main user workflows and the order of operations |
+
+## How to use these documents
+1. Read `01_System_Architecture.md` first.
+2. Review the class responsibilities in `02_Class_Diagram.md`.
+3. Study each data structure document before implementing that structure.
+4. Use `08_System_Workflow.md` to check that the modules work together.
+5. Update the documents if the instructor approves a different scope or implementation.
+
+These documents describe a design, not completed functionality. Do not claim that a feature is implemented until its code and tests exist.
